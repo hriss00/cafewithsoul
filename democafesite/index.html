@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee with Soul - Vintage Cafe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-bg"></div>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-coffee"></i>
+                </div>
+                <h1>Coffee with Soul</h1>
+                <div class="logo-accent"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="header-decoration">
+            <div class="decoration-left"></div>
+            <div class="decoration-center"></div>
+            <div class="decoration-right"></div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Welcome to Coffee with Soul</h2>
+                <p>Where every cup tells a story</p>
+                <a href="#menu" class="btn">Explore Our Menu</a>
+            </div>
+            <div class="hero-elements">
+                <div class="floating-coffee"></div>
+                <div class="floating-beans"></div>
+                <div class="floating-croissant"></div>
+                <div class="floating-tiramisu"></div>
+                <div class="floating-espresso"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At Coffee with Soul, we believe that great coffee is more than just a drink—it's an experience. Our vintage-inspired cafe offers a warm, inviting atmosphere where you can relax, connect, and savor the finest brews crafted with passion and tradition.</p>
+            <div class="quote">
+                <blockquote>"Coffee is the common man's gold, and like gold, it brings to every person the feeling of luxury and nobility." - Sheik-Abd-al-Kadir</blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Coffee Beans">
+                <h4>Coffee Beans</h4>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Cappuccino">
+                <h4>Cappuccino</h4>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Croissant">
+                <h4>Croissant</h4>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Avocado Toast">
+                <h4>Avocado Toast</h4>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Tiramisu">
+                <h4>Tiramisu</h4>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Espresso Machine">
+                <h4>Espresso Machine</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="coffees">Coffees</button>
+                <button class="tab-btn" data-tab="foods">Foods</button>
+                <button class="tab-btn" data-tab="drinks">Drinks</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+            </div>
+            <div class="menu-content">
+                <div id="coffees" class="tab-content active">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Espresso">
+                        <h3>Espresso</h3>
+                        <p>Rich, bold, and perfectly extracted. $3.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cappuccino">
+                        <h3>Cappuccino</h3>
+                        <p>Velvety foam atop our signature espresso. $4.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Latte">
+                        <h3>Latte</h3>
+                        <p>Smooth and creamy, with steamed milk. $4.00</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Mocha">
+                        <h3>Mocha</h3>
+                        <p>Chocolate and espresso harmony. $4.75</p>
+                    </div>
+                </div>
+                <div id="foods" class="tab-content">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Croissant">
+                        <h3>Croissant</h3>
+                        <p>Flaky, buttery pastry. $3.00</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Avocado Toast">
+                        <h3>Avocado Toast</h3>
+                        <p>Fresh avocado on artisanal bread. $7.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1541599468348-e96984315621?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Quiche Lorraine">
+                        <h3>Quiche Lorraine</h3>
+                        <p>Savory pie with bacon and cheese. $8.00</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Chocolate Brownie">
+                        <h3>Chocolate Brownie</h3>
+                        <p>Decadent and fudgy. $4.50</p>
+                    </div>
+                </div>
+                <div id="drinks" class="tab-content">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Matcha Latte">
+                        <h3>Matcha Latte</h3>
+                        <p>Earthy green tea with steamed milk. $5.00</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Chai Tea">
+                        <h3>Chai Tea</h3>
+                        <p>Spiced tea blend. $4.00</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Fresh Orange Juice">
+                        <h3>Fresh Orange Juice</h3>
+                        <p>Squeezed daily. $4.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Herbal Infusion">
+                        <h3>Herbal Infusion</h3>
+                        <p>Calming chamomile tea. $3.50</p>
+                    </div>
+                </div>
+                <div id="desserts" class="tab-content">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Tiramisu">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers. $6.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cheesecake">
+                        <h3>Cheesecake</h3>
+                        <p>Creamy New York-style cheesecake. $5.50</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Macarons">
+                        <h3>Macarons</h3>
+                        <p>Delicate French almond cookies in assorted flavors. $2.50 each</p>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Chocolate Lava Cake">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p>Warm chocolate cake with molten center. $7.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial">
+                <p>"The atmosphere here is magical. Every visit feels like stepping back in time, and the coffee is unparalleled." - Sarah J.</p>
+            </div>
+            <div class="testimonial">
+                <p>"Coffee with Soul isn't just a cafe; it's a sanctuary. The vintage charm and friendly staff make it my go-to spot." - Michael R.</p>
+            </div>
+            <div class="testimonial">
+                <p>"Their espresso is a work of art. Paired with the cozy ambiance, it's the perfect escape from the modern world." - Emily T.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Vintage Lane, Old Town, CA 90210</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>(555) 123-4567</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>hello@coffeewithsoul.com</p>
+                </div>
+            </div>
+            <div class="social-media">
+                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Coffee with Soul. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
